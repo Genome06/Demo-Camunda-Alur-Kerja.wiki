@@ -61,7 +61,7 @@ public class Demo2Application {
 
 ## Notifikasi
 
-- [Notifikasi Email]()
+- [Notifikasi Email](https://github.com/Genome06/Demo-Camunda-Alur-Kerja/wiki/Notifikasi-Email)
 - [Notifikasi Telegram]()
 
 # Contributions
