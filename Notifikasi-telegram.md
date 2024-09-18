@@ -74,6 +74,18 @@ ${notifier.getTelegramService().getInstance()
                 .send()}
 ```
 
+## Dengan Synthax .concat
+```js
+${notifier.getTelegramService().getInstance()
+                .put("name", "name")
+                .put("username", "username")
+                .put("role", "role")
+                .put("reason", "reason")
+                .account("Baltasar")
+                .setText("Hello ".concat(name).concat("Klaim Kesehatan kamu ditolak karena alasan ").concat(reason))
+                .send()}
+```
+
 | function | description |
 | ------ | ------ |
 |setTopicId|set Topic  id yang mau di kirim|
